@@ -1,0 +1,19 @@
+# nonprofit-citation-notes-citation-collect-nonprofit-python-m
+
+> Collect, deduplicate, and archive nonprofit research citations with Python.
+
+## What this repository proves
+
+User outcome: A runnable citation collection workflow with typed domain records and a focused deduplication test.
+Use case: research citation archive
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: storage.bucket.create, web.search, web.scrape, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `tests/test_citation_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
